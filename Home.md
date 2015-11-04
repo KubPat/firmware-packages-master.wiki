@@ -1,20 +1,20 @@
 # Vítejte v našem deníku práce!
 na dalších řádcích se můžete seznámit s postupem práce.
 
-20.9. Přeložení oficiálních stránek freifunk, včetně návodů na konfiguraci routerů.
+## 20.9. Přeložení oficiálních stránek freifunk, včetně návodů na konfiguraci routerů.
       Download firmwaru na pozdější nahrání na routery.
 
-27.9. Seznámení s hardwarem, konkrétně s routrem TP LINK - WR1043ND a TP LINK WR941ND.
+## 27.9. Seznámení s hardwarem, konkrétně s routrem TP LINK - WR1043ND a TP LINK WR941ND.
       
-14.10. Nahrání OpenWrt na router WR1043ND.
+## 14.10. Nahrání OpenWrt na router WR1043ND.
 
-26.11. Založení virtuálního stroje a spojení přes SSH kubpat.
+## 26.11. Založení virtuálního stroje a spojení přes SSH kubpat.
 
-27.11. Přihlášení kubpat ssh root@192.168.22.113
+## 27.11. Přihlášení kubpat ssh root@192.168.22.113
        IP router 192.168.42.1 (TP LINK - WR1043ND)
        192.168.3.1 (TP LINK WR941ND)
 
-3.11. Zadání příkazů na stažení firmwaru: 
+## 3.11. Zadání příkazů na stažení firmwaru: 
       1) apt-get install git subversion build-essential libncurses5-dev zlib1g-dev gawk \
       unzip libxml-perl flex wget gawk libncurses5-dev gettext quilt python libssl-dev
 
@@ -24,7 +24,7 @@ na dalších řádcích se můžete seznámit s postupem práce.
 
 The build will take some time. You can improve the build time with build options such as -j <number of cores>. V=s will give more verbose error messages.
 
-4.11. Po zjištění nedostatku velikosti disku jsme museli disk zvětšit na 20GB.
+## 4.11. Po zjištění nedostatku velikosti disku jsme museli disk zvětšit na 20GB.
 
 Kompilace firmwaru přes SSH, nahrání z SSH zkompilovaný firmware na PC a následně  na     router TP LINK  WR941ND.
 
@@ -43,4 +43,4 @@ Nutno udělat číslovací plán
 
 Přidání firmwaru - OpenWrt na modul NanoStation M2, s defaultní adresou 192.168.1.20
 
-Vypracovali: Jakub Smija a Patrik Málik.
+## Vypracovali: Jakub Smija a Patrik Málik.
