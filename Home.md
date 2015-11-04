@@ -1,5 +1,5 @@
 # Vítejte v našem deníku práce!
-na dalších řádcích se můžete seznámit s postupem práce.
+- Na dalších řádcích se můžete seznámit s postupem práce.
 
 ## 20.9. 
 - Přeložení oficiálních stránek freifunk, včetně návodů na konfiguraci routerů.
