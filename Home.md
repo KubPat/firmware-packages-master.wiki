@@ -16,3 +16,5 @@ The build will take some time. You can improve the build time with build options
 
 Kompilace firmwaru přes SSH, nahrání z SSH zkompilovaný firmware na PC a následně na router TP LINK  
 WR941ND.
+
+4.11. Po zjištění nedostatku velikosti disku jsme museli disk zvětšit na 20GB.
