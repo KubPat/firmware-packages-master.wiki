@@ -50,4 +50,15 @@ Nutno udělat číslovací plán
 
 Přidání firmwaru - OpenWrt na modul NanoStation M2, s defaultní adresou 192.168.1.20
 
+## 10.11.  
+- Nastavení nových INTERFACU na oba dva routery (WR1043ND = 192.168.42.1) a (WR941ND = 192.168.44.1). Také jsme nastavili adresu sítě na 192.168.43.0.
+
+- Na routeru WR1043ND jsme vytvořili novou wifi sít mesh pomocí OLSR(192.168.43.0).
+
+- Připojili jsme se k wifi routerem WR941ND a nastavili potřebné konfigurace. Routery mezi sebou kominukují, 
+ale na routru (WR941ND) dělá problém firewall.
+
+V dalším kroku musíme vyřešit problém s firewallem.
+
+
 ## Vypracovali: Jakub Smija a Patrik Málik.
