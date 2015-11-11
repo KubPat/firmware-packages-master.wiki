@@ -64,7 +64,6 @@ V dalším kroku musíme vyřešit problém s firewallem.
 Zjistili jsme, že problém není ve firewall. Problém byl v routovacích tabulkách. Museli jsme vytvořit novou routovací tabulku. Máme dvě(může být i několik) tabulky první je hlavní(main) tabulka a druhá tabulka OLSR.
 
 příkazy: 1) ip rule add from 192.168.44.160 table olsr
-         
          2) ip rule add to 192.168.44.0/24 table olsr
 
 
