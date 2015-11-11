@@ -63,9 +63,16 @@ V dalším kroku musíme vyřešit problém s firewallem.
 ## 11.10. 
 Zjistili jsme, že problém není ve firewall. Problém byl v routovacích tabulkách. Museli jsme vytvořit novou routovací tabulku. Máme dvě(může být i několik) tabulky první je hlavní(main) tabulka a druhá tabulka OLSR.
 
-příkazy: 1) ip rule add from 192.168.44.160 table olsr
+příkazy: 1) ip rule add from 192.168.44.160/024 table olsr
         
          2) ip rule add to 192.168.44.0/24 table olsr
 
+1) ip rule flush
+
+      a)mesh lan 10.0.2.0/24
+      b)192.168.42.1 (lan) 
+      c)pak mash 10.0.0.0/30
+      d)pak lan 192.168.44.0/24
+      e) mesh lan 10.0.0.1.0/24
 
 ## Vypracovali: Jakub Smija a Patrik Málik.
