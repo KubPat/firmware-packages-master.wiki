@@ -60,7 +60,7 @@ ale na routru (WR941ND) dělá problém firewall.
 
 V dalším kroku musíme vyřešit problém s firewallem.
 
-## 11.10. 
+## 11.11. 
 Zjistili jsme, že problém není ve firewall. Problém byl v routovacích tabulkách. Museli jsme vytvořit novou routovací tabulku. Máme dvě(může být i několik) tabulky první je hlavní(main) tabulka a druhá tabulka OLSR.
 
 příkazy: 1) ip rule add from 192.168.44.160/024 table olsr
@@ -74,10 +74,13 @@ příkazy: 1) ip rule add from 192.168.44.160/024 table olsr
       c)pak mash 10.0.0.0/30
       d)pak lan 192.168.44.0/24
       e) mesh lan 10.0.0.1.0/24
-nastavení adresních prostoru na porty eth0.3 
-nastavení portu 3 (dhcp, mash)
-nastavení bridge
-nastavení firewallových providel mesh je za nat atd
-dva prostory na veřejné ip adresy
+
+
+## 18.11. 
+- nastavení adresních prostoru na porty eth0.3 
+- nastavení portu 3 (dhcp, mash)
+- nastavení bridge
+- nastavení firewallových providel mesh je za nat atd
+- dva prostory na veřejné ip adresy
 ## Vypracovali: Jakub Smija a Patrik Málik.
 
