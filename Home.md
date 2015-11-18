@@ -76,6 +76,7 @@ příkazy: 1) ip rule add from 192.168.44.160/024 table olsr
       e) mesh lan 10.0.0.1.0/24
 nastavení adresních prostoru na porty eth0.3 
 nastavení portu 3 (dhcp, mash)
+nastavení bridge
 dva prostory na veřejné ip adresy
 ## Vypracovali: Jakub Smija a Patrik Málik.
 
