@@ -89,6 +89,11 @@ příkazy: 1) ip rule add from 192.168.44.160/024 table olsr
 - Ad-Hoc - bezpečnější, druhá a třetí strana můžou kominukovat přímo spolu a vidí se.
 
 - Přidání zařízení  Mikrotik Routeboard, ze kterého musíme vytvořit Koncentrátor.
+(http://routerboard.com/RB2011UiAS-2HnD-IN)
+OpenVpc na mikrotiku
+nastavení veřejné adresy 192.168.45.1/25 na ether2
+
+wiki.mikrotik.com/wiki/OpenVPN_Configuration_Step_by_Step
 
 
 
