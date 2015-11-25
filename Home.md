@@ -83,7 +83,8 @@ příkazy: 1) ip rule add from 192.168.44.160/024 table olsr
 - nastavení firewallových providel mesh je za nat atd
 - dva prostory na veřejné ip adresy
 
-## 25.11.  Vytvoření nové wifi na routeru 192.168.42.1
+## 25.11. 
+- Vytvoření nové wifi na routeru 192.168.42.1
 - Acces Point - centralizovaný, druhá a třetí strana se nevidí.
 - Ad-Hoc - bezpečnější, druhá a třetí strana můžou kominukovat přímo spolu a vidí se.
 
