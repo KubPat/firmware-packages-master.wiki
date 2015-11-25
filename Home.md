@@ -88,5 +88,9 @@ příkazy: 1) ip rule add from 192.168.44.160/024 table olsr
 - Acces Point - centralizovaný, druhá a třetí strana se nevidí.
 - Ad-Hoc - bezpečnější, druhá a třetí strana můžou kominukovat přímo spolu a vidí se.
 
+- Přidání zařízení  Mikrotik Routeboard, ze kterého musíme vytvořit Koncentrátor.
+
+
+
 ## Vypracovali: Jakub Smija a Patrik Málik.
 
