@@ -95,6 +95,13 @@ nastavení veřejné adresy 192.168.45.1/25 na ether2
 
 wiki.mikrotik.com/wiki/OpenVPN_Configuration_Step_by_Step
 
+V době kdy už máme s projektem finišovat se objevil zavazný problém
+při generaci certifikatu nejde vložit jméno templatu po příkazu
+ create-certificate-request je vyskočí template: a nejde nic zadat
+o pokus přidání ceritfikatu add template nejde zadat nic
+
+
+
 
 
 ## Vypracovali: Jakub Smija a Patrik Málik.
