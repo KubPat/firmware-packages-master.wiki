@@ -100,6 +100,9 @@ při generaci certifikatu nejde vložit jméno templatu po příkazu
  create-certificate-request je vyskočí template: a nejde nic zadat
 o pokus přidání ceritfikatu add template nejde zadat nic
 
+Přihlašení na sense, vytvoření virtuálního stroje.
+Vygenerování certifikátu a nashlédné nahrání do routeru.
+
 
 
 
