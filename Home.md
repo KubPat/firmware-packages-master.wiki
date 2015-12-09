@@ -103,7 +103,7 @@ o pokus přidání ceritfikatu add template nejde zadat nic
 Přihlašení na sense, vytvoření virtuálního stroje.
 Vygenerování certifikátu a nashlédné nahrání do routeru.
 
-
+https://github.com/freifunk-berlin/ca.berlin.freifunk.net
 
 
 
